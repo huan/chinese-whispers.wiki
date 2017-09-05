@@ -1,5 +1,8 @@
 Welcome to the chinese-whispers wiki!
 
+PYTHON VERSION
+--------------
+
 ```python
 from random import shuffle
 import networkx as nx
@@ -73,6 +76,9 @@ for z in range(0,iterations):
 
 print(G.node)
 ```
+
+TYPESCRIPT VERSION
+------------------
 
 ```ts
 const jsnx              = require('jsnetworkx')
